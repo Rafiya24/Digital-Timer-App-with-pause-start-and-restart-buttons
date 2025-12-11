@@ -3,7 +3,14 @@
   height: 100vh;
   background-image: linear-gradient(to right, #defafe, #cffcf1);
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 5px;
+}
+.sub-container {
+  display: flex;
+  justify-content: space-between;
 }
 .sub-container-1 {
   background-image: url('https://assets.ccbp.in/frontend/react-js/digital-timer-elapsed-bg.png');
@@ -14,11 +21,13 @@
   align-items: center;
 }
 .sub-container-2 {
-  width: 10vw;
+  width: 35vw;
+  height: 30vh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
+  align-self: center;
 }
 .circle-container {
   height: 230px;
@@ -26,6 +35,7 @@
   border-radius: 360px;
   background-color: #ffffff;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
 }
@@ -38,4 +48,59 @@
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+}
+.fixed-number-container {
+  height: 50px;
+  width: 100px;
+  background-image: linear-gradient(to right, #defafe, #00d9f5);
+  font-family: roboto;
+  border-radius: 7px;
+  display: flex;
+  justify-content: center;
+  align-items: centers;
+}
+.play-pause-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.play-pause-img {
+  height: 40px;
+  width: 40px;
+}
+.start-reset {
+  font-size: 35px;
+  font-family: roboto;
+}
+.btn {
+  height: 60px;
+  width: 150px;
+  border: none;
+  background-color: transparent;
+  margin-left: 5px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.increment-decrement {
+  height: 30px;
+  width: 30px;
+  border: none;
+  background-color: transparent;
+  margin-top: 15px;
+}
+.para {
+  font-size: 35px;
+  margin: 5px;
+  font-family: roboto;
+}
+.is-running-or-paused {
+  font-size: 15px;
+  font-family: roboto;
+  color: #0f172a;
+}
+.the-time {
+  font-family: roboto;
+  color: #00d9f5;
+  font-size: 30px;
 }
